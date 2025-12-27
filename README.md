@@ -1,6 +1,16 @@
 ## About Me
-👋 Hi, I’m Rayyan Mohamed!<br>I’m a passionate developer building projects in C++, Python, JavaScript and more. My work spans from creative tools like Smart-Stick and Stock Sentiment Analysis to useful utilities such as my portfolio site and learning repos like python-learning. I love exploring innovative solutions, learning new technologies, and contributing to projects that make a difference.<br><br>What you’ll find here:<br>	•	Interactive and practical coding projects<br>	•	Diverse portfolio of applications and scripts<br>	•	Learning resources and experiment code<br><br>Let’s build cool things together!
+👋 Hi, I’m Rayyan Mohamed! I’m a passionate developer with a love for building innovative projects. From C++ and Python to JavaScript and beyond, I enjoy exploring new technologies and creating tools that make a difference. My work includes everything from creative projects like Smart-Stick to practical utilities like my portfolio site. I’m always eager to learn, grow, and collaborate on exciting new ideas.
 
+## Featured Projects
+
+### 🚀 Smart-Stick
+A cutting-edge tool designed to assist visually impaired individuals with navigation. This project integrates multiple sensors to provide real-time feedback and ensure safer mobility.
+
+### 🌐 portfolio-site
+My personal portfolio website, showcasing my skills and projects in a clean, modern design. This site is a testament to my passion for web development and user-centric design.
+
+### 📈 Stock-Sentiment-Analysis
+An intelligent system that uses AI to analyze news headlines and predict stock market trends. This project combines my interests in machine learning and data analysis to provide valuable insights.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rayyan_mohamed36) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rayyanmohamed36) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rayyamohamed36@gmail.com) 
